@@ -39,7 +39,7 @@ This project is a hands-on way to learn modern React with TypeScript while build
 4. (Optional) Refresh player data
    cd scripts
    pip install requests
-   python fetch_games.py
+   python fetch_game.py
 
 5. Run the app
    npm run dev
